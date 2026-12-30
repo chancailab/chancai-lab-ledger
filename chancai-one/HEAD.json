@@ -1,9 +1,9 @@
 {
   "strategy_id": "chancai-one",
-  "date_bj": "2026-12-29",
-  "record_count": 34,
-  "head_hash": "23cfa509858afaff133b0274d703a7ed023ce9a3812ff87b33c7f61e36294ff0",
-  "prev_hash": "3cdbf963e09b77683aa09c10f2b6783e75a010743ed28006536979812c289c76",
-  "anchored_at_utc": "2026-12-29T16:10:00.011522+00:00",
+  "date_bj": "2026-12-30",
+  "record_count": 35,
+  "head_hash": "5ff502b615cffc226c1d357269c0e5fc791c18a9bd6d8da10068c4d84cc166a4",
+  "prev_hash": "23cfa509858afaff133b0274d703a7ed023ce9a3812ff87b33c7f61e36294ff0",
+  "anchored_at_utc": "2026-12-30T16:10:00.012232+00:00",
   "algorithm": "SHA-256 over canonical JSON (sorted keys, no whitespace, fixed decimals)"
 }
